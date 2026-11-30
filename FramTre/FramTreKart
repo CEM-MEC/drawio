@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="lUX92eJJRew8YhjKl_jy">
-    <mxGraphModel dx="-808" dy="-217" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="-594" dy="28" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -125,6 +125,80 @@
             <mxPoint x="3031.17" y="859.67" as="sourcePoint" />
             <mxPoint x="3837.83" y="1209.67" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-16" edge="1" parent="1" source="RILzqwXJSnihhK2Mbvc7-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=9;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RILzqwXJSnihhK2Mbvc7-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Tømmerkontrakt" vertex="1">
+          <mxGeometry height="60" width="207" x="7513" y="3012" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Sortiment" vertex="1">
+          <mxGeometry height="60" width="120" x="7467" y="3185" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-3" edge="1" parent="1" source="RILzqwXJSnihhK2Mbvc7-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.469;entryY=0.037;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Helvetica;fontSize=9;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RILzqwXJSnihhK2Mbvc7-2">
+          <mxGeometry relative="1" x="0.0182" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-5" edge="1" parent="1" source="RILzqwXJSnihhK2Mbvc7-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=9;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RILzqwXJSnihhK2Mbvc7-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Hensyn&amp;nbsp;&lt;br&gt;(consideration)" vertex="1">
+          <mxGeometry height="60" width="120" x="7745" y="2881" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-7" edge="1" parent="1" source="RILzqwXJSnihhK2Mbvc7-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=9;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RILzqwXJSnihhK2Mbvc7-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Skogeier&lt;div&gt;(account)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="7235" y="3012" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-9" edge="1" parent="1" source="RILzqwXJSnihhK2Mbvc7-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=9;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RILzqwXJSnihhK2Mbvc7-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Kontakt" vertex="1">
+          <mxGeometry height="60" width="120" x="7019" y="3012" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-12" edge="1" parent="1" source="RILzqwXJSnihhK2Mbvc7-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=9;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RILzqwXJSnihhK2Mbvc7-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Eiendom 1" vertex="1">
+          <mxGeometry height="60" width="120" x="7253" y="2827" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-13" edge="1" parent="1" source="RILzqwXJSnihhK2Mbvc7-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=9;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RILzqwXJSnihhK2Mbvc7-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="7459" y="2949.3" />
+              <mxPoint x="7295" y="2949.3" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Eiendom 2" vertex="1">
+          <mxGeometry height="60" width="120" x="7399" y="2827" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Hentested" vertex="1">
+          <mxGeometry height="60" width="120" x="7652" y="3185" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-20" edge="1" parent="1" source="RILzqwXJSnihhK2Mbvc7-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=9;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RILzqwXJSnihhK2Mbvc7-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Tømmerkontraktentreprenører" vertex="1">
+          <mxGeometry height="60" width="207" x="7185" y="3139" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-19" edge="1" parent="1" source="RILzqwXJSnihhK2Mbvc7-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=9;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RILzqwXJSnihhK2Mbvc7-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Account" vertex="1">
+          <mxGeometry height="60" width="207" x="6932" y="3139" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-21" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;" value="Skogdata / VSYS" vertex="1">
+          <mxGeometry height="200" width="200" x="8100" y="2658" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-23" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;" value="ALLMA" vertex="1">
+          <mxGeometry height="200" width="200" x="8100" y="2908" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Kart" vertex="1">
+          <mxGeometry height="30" width="60" x="8091" y="2939" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Måling og priser" vertex="1">
+          <mxGeometry height="30" width="60" x="8106" y="2683" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
