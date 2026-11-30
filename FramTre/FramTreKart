@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="lUX92eJJRew8YhjKl_jy">
-    <mxGraphModel dx="-594" dy="28" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="-828" dy="-110" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -199,6 +199,34 @@
         </mxCell>
         <mxCell id="RILzqwXJSnihhK2Mbvc7-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Måling og priser" vertex="1">
           <mxGeometry height="30" width="60" x="8106" y="2683" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-27" edge="1" parent="1" source="RILzqwXJSnihhK2Mbvc7-21" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=9;fontColor=default;exitX=0;exitY=0.5;exitDx=0;exitDy=0;strokeWidth=10;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0021" as="geometry">
+            <Array as="points">
+              <mxPoint x="8023" y="2753.33" />
+            </Array>
+            <mxPoint x="7585" y="3041" as="sourcePoint" />
+            <mxPoint x="7804" y="2739" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-28" connectable="0" parent="RILzqwXJSnihhK2Mbvc7-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=24;" value="SSIS" vertex="1">
+          <mxGeometry relative="1" x="-0.0695" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-29" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontFamily=Helvetica;fontSize=9;fontColor=default;exitX=0;exitY=0.5;exitDx=0;exitDy=0;strokeWidth=2;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0021" as="geometry">
+            <Array as="points">
+              <mxPoint x="8023" y="2795.33" />
+            </Array>
+            <mxPoint x="8100" y="2800" as="sourcePoint" />
+            <mxPoint x="7804" y="2781" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-30" connectable="0" parent="RILzqwXJSnihhK2Mbvc7-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=24;" value="Logic Apps" vertex="1">
+          <mxGeometry relative="1" x="-0.0695" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
