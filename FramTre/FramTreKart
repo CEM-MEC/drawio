@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="lUX92eJJRew8YhjKl_jy">
-    <mxGraphModel dx="-828" dy="-110" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="-306" dy="198" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -141,6 +141,9 @@
         <mxCell id="RILzqwXJSnihhK2Mbvc7-5" edge="1" parent="1" source="RILzqwXJSnihhK2Mbvc7-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=9;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RILzqwXJSnihhK2Mbvc7-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-32" edge="1" parent="1" source="RILzqwXJSnihhK2Mbvc7-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=9;fontColor=default;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="RILzqwXJSnihhK2Mbvc7-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="RILzqwXJSnihhK2Mbvc7-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Hensyn&amp;nbsp;&lt;br&gt;(consideration)" vertex="1">
           <mxGeometry height="60" width="120" x="7745" y="2881" as="geometry" />
         </mxCell>
@@ -230,6 +233,9 @@
         </mxCell>
         <mxCell id="RILzqwXJSnihhK2Mbvc7-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Ordre&lt;/b&gt;&lt;br&gt;Skogkulturkontrakt&lt;div&gt;Skog og miljøplan&lt;/div&gt;" vertex="1">
           <mxGeometry height="90" width="189" x="7793" y="2994" as="geometry" />
+        </mxCell>
+        <mxCell id="RILzqwXJSnihhK2Mbvc7-33" parent="1" style="whiteSpace=wrap;html=1;" value="Map Elements" vertex="1">
+          <mxGeometry height="60" width="120" x="7745" y="2793" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
