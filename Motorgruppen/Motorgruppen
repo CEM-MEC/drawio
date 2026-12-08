@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="jEIxzZldczrSgRje9iTV">
-    <mxGraphModel dx="-828" dy="1200" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="-1836" dy="690" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -234,11 +234,11 @@
         </mxCell>
         <mxCell id="TOxKMLUZtd2tu09rNigA-26" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontFamily=Helvetica;fontSize=9;fontColor=default;defaultLabelBackgroundColor=page;fillColor=#ffff88;strokeColor=#0245FF;strokeWidth=3;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="4110.01" y="1047.74" as="sourcePoint" />
-            <mxPoint x="4110" y="886.2600000000001" as="targetPoint" />
+            <mxPoint x="4196.01" y="1047.74" as="sourcePoint" />
+            <mxPoint x="4196" y="886.2600000000001" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="TOxKMLUZtd2tu09rNigA-27" connectable="0" parent="TOxKMLUZtd2tu09rNigA-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=17;defaultLabelBackgroundColor=page;" value="24.11" vertex="1">
+        <mxCell id="TOxKMLUZtd2tu09rNigA-27" connectable="0" parent="TOxKMLUZtd2tu09rNigA-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=17;defaultLabelBackgroundColor=page;" value="08.11" vertex="1">
           <mxGeometry relative="1" x="0.7705" y="2" as="geometry">
             <mxPoint x="4" y="-31" as="offset" />
           </mxGeometry>
@@ -764,14 +764,14 @@
         <mxCell id="tWskuV3CQkzK9rGUrt0w-3" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;b&gt;24.11 - Møte&lt;/b&gt;&lt;div&gt;&lt;br&gt;Er Kate tilbake? Kan NH ta kontakt?&lt;br&gt;&lt;br&gt;&lt;b&gt;&lt;u&gt;Når Magnus kommer inn&lt;/u&gt;&lt;/b&gt;&lt;br&gt;Møte med Autofacets&lt;br&gt;Møte med Peritus&amp;nbsp;&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="156" width="364" x="5144" y="2957" as="geometry" />
         </mxCell>
-        <mxCell id="CSouO6GZHM6cV3usd2ZH-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;fontSize=14;align=center;verticalAlign=middle;" value="&lt;b&gt;235,5 t (11,89 %)&lt;/b&gt;" vertex="1">
-          <mxGeometry height="24" width="196" x="3564" y="1024" as="geometry" />
-        </mxCell>
-        <mxCell id="CSouO6GZHM6cV3usd2ZH-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;fontSize=14;align=center;verticalAlign=middle;" value="&lt;b&gt;291 t (14,70 %)&lt;/b&gt;" vertex="1">
-          <mxGeometry height="24" width="243" x="3760" y="1024" as="geometry" />
-        </mxCell>
         <mxCell id="CSouO6GZHM6cV3usd2ZH-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Kan vi få inn Clickdimensions tidligere? Carl Erik snakker med Glenn og Niels Henrik&lt;div&gt;&lt;br&gt;&lt;div&gt;&lt;br&gt;NH kan kalle inn Kate til møte.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="126" width="265" x="4118" y="1785" as="geometry" />
+        </mxCell>
+        <mxCell id="AX91qfSF5NuYdWF1cqv8-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;fontSize=14;align=center;verticalAlign=middle;" value="&lt;b&gt;235,5 t (11,89 %)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="24" width="196" x="3564" y="1024" as="geometry" />
+        </mxCell>
+        <mxCell id="AX91qfSF5NuYdWF1cqv8-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;fontSize=14;align=center;verticalAlign=middle;" value="&lt;b&gt;358 t (18,08 %)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="24" width="298" x="3760" y="1024" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
