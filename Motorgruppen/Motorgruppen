@@ -56,7 +56,7 @@
           <mxGeometry height="542" width="250" x="3838" y="1227" as="geometry" />
         </mxCell>
         <mxCell id="1EHxAnuaM5fACTTxyQjN-17" parent="Dcc1f5_YDKYtYkoTO81--13" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
-          <mxGeometry height="80" width="179" x="10" y="450" as="geometry" />
+          <mxGeometry height="80" width="218" x="10" y="450" as="geometry" />
         </mxCell>
         <mxCell id="1EHxAnuaM5fACTTxyQjN-15" parent="Dcc1f5_YDKYtYkoTO81--13" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
           <mxGeometry height="80" width="215" x="10" y="358" as="geometry" />
@@ -765,13 +765,16 @@
           <mxGeometry height="156" width="364" x="5144" y="2957" as="geometry" />
         </mxCell>
         <mxCell id="CSouO6GZHM6cV3usd2ZH-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Kan vi få inn Clickdimensions tidligere? Carl Erik snakker med Glenn og Niels Henrik&lt;div&gt;&lt;br&gt;&lt;div&gt;&lt;br&gt;NH kan kalle inn Kate til møte.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="126" width="265" x="4118" y="1785" as="geometry" />
+          <mxGeometry height="126" width="265" x="4137" y="1948" as="geometry" />
         </mxCell>
         <mxCell id="AX91qfSF5NuYdWF1cqv8-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;fontSize=14;align=center;verticalAlign=middle;" value="&lt;b&gt;235,5 t (11,89 %)&lt;/b&gt;" vertex="1">
           <mxGeometry height="24" width="196" x="3564" y="1024" as="geometry" />
         </mxCell>
         <mxCell id="AX91qfSF5NuYdWF1cqv8-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;fontSize=14;align=center;verticalAlign=middle;" value="&lt;b&gt;358 t (18,08 %)&lt;/b&gt;" vertex="1">
           <mxGeometry height="24" width="298" x="3760" y="1024" as="geometry" />
+        </mxCell>
+        <mxCell id="AX91qfSF5NuYdWF1cqv8-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Testing gjenstår med Kate&lt;br&gt;(venter på Kate)" vertex="1">
+          <mxGeometry height="30" width="184" x="3857" y="1784" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
